@@ -1,8 +1,8 @@
 {
-  "version": "0.3.7",
-  "versionCode": 20,
+  "version": "0.3.8",
+  "versionCode": 21,
   "name": "Animastor Android",
   "minSdk": 24,
-  "releaseDate": "2026-11-28",
-  "notes": "Клиент больше не обращается к устаревшим эндпоинтам генерации и импорта (v2 generate API)"
+  "releaseDate": "2026-11-29",
+  "notes": "Убраны индикатор «книга изменена» и строки blocked/interrupted — legacy-оркестрация удалена"
 }
